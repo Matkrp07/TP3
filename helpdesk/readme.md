@@ -2,7 +2,7 @@
 
 ## 1. Présentation du projet
 
-Projet réalisé dans le cadre du TP PHP orienté objet de l'IPSSI.
+Projet réalisé dans le cadre du TP PHP orienté.
 
 L'objectif est de développer un système simple de gestion de tickets informatiques, en utilisant la programmation orientée objet et une architecture organisée en plusieurs couches.
 
